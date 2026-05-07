@@ -216,7 +216,7 @@ python demo_app.py  # Edit script to change port
 ### Module Not Found
 ```bash
 # Reinstall dependencies
-pip install -r requirements.txt
+uv sync
 ```
 
 ## Tips for Best Results

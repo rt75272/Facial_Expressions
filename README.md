@@ -6,7 +6,7 @@ A PyTorch-based deep learning model for classifying facial expressions into 5 em
 
 ```bash
 # 1. Install dependencies
-pip install -r requirements.txt
+uv sync
 
 # 2. Train the model (if not already trained)
 python train_model.py
@@ -38,7 +38,7 @@ The CNN model consists of:
 
 Install dependencies:
 ```bash
-pip install -r requirements.txt
+uv sync
 ```
 
 ## Usage
