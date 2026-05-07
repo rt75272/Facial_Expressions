@@ -7,7 +7,7 @@ This guide shows you how to use the trained model to predict emotions in your ow
 Make sure you have:
 1. Trained the model (run `python train_model.py`)
 2. Model file exists: `facial_expression_model.pth`
-3. All dependencies installed (run `pip install -r requirements.txt`)
+3. All dependencies installed (run `uv sync`)
 
 ## Quick Start
 
@@ -146,7 +146,7 @@ Error: Model file not found: facial_expression_model.pth
 ```
 ModuleNotFoundError: No module named 'gradio'
 ```
-**Solution:** Install dependencies: `pip install -r requirements.txt`
+**Solution:** Install dependencies: `uv sync`
 
 ### CUDA Out of Memory
 ```
